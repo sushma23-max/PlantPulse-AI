@@ -5,3 +5,4 @@ numpy==2.1.3
 opencv-python-headless==4.11.0.86
 joblib
 Pillow
+scikit-learn==1.9.1
