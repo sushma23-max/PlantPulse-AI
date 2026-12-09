@@ -21,7 +21,7 @@ st.set_page_config(
 )
 
 PROJECT_DIR = Path(__file__).resolve().parent
-MODEL_PATH = PROJECT_DIR / "rice_mobilenetv2_model.keras"
+MODEL_PATH = PROJECT_DIR / "rice_mobilenetv2_finetuned.keras"
 ENCODER_PATH = PROJECT_DIR / "rice_label_encoder.pkl"
 
 
@@ -272,10 +272,16 @@ else:
         confidence = float(predictions[0][predicted_index]) * 100
 
         guidance_original = crop_guidance.get(predicted_label)
+        predicted_display_name = get_guidance_translation(
+        lang,
+        predicted_label,
+        "name",
+       guidance_original.get("name", predicted_label) if guidance_original else predicted_label
+)
 
         with right:
             st.markdown(f"### 🌿 {text('analysis')}")
-            st.metric(text("prediction"), predicted_label.replace("_", " "))
+            st.metric(text("prediction"), predicted_display_name)
             st.metric(text("confidence"), f"{confidence:.2f}%")
             st.progress(min(max(confidence / 100, 0.0), 1.0))
             st.caption(text("confidence_note"))

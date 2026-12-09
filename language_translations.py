@@ -34,6 +34,19 @@ translations = {
         "disclaimer": "PlantPulse AI provides preliminary image-based predictions and general crop guidance. Confirm the diagnosis with an agricultural expert before treatment. Product choice, dose and application rate must follow the currently approved label and local agricultural advice.",
         "category": "Category",
     },
+    "category": "Category",
+    "disease_names": {
+    "01_Bacterial_leaf_blight": "Bacterial Leaf Blight",
+    "02_Brown_spot": "Brown Spot",
+    "03_False_smut": "False Smut",
+    "04_leaf_sheath_blight": "Leaf Sheath Blight",
+    "05_Leaf_folder": "Leaf Folder",
+    "06_Rice_skipper": "Rice Skipper",
+    "07_White_stem_borer": "White Stem Borer",
+    "08_Yellow_stem_borer": "Yellow Stem Borer",
+    "Healthy": "Healthy"
+},
+
     "te": {
         "app_title": "ప్లాంట్ పల్స్ AI",
         "select_language": "భాషను ఎంచుకోండి",
@@ -68,6 +81,17 @@ translations = {
         "prediction": "అంచనా",
         "confidence": "నమ్మక స్థాయి",
     },
+    "disease_names": {
+    "01_Bacterial_leaf_blight": "బాక్టీరియా ఆకు ఎండు తెగులు",
+    "02_Brown_spot": "గోధుమ మచ్చ తెగులు",
+    "03_False_smut": "కృత్రిమ కాటుక తెగులు",
+    "04_leaf_sheath_blight": "ఆకు తొడుగు ఎండు తెగులు",
+    "05_Leaf_folder": "ఆకు ముడత పురుగు",
+    "06_Rice_skipper": "వరి స్కిప్పర్ పురుగు",
+    "07_White_stem_borer": "తెల్ల కాండం తొలిచే పురుగు",
+    "08_Yellow_stem_borer": "పసుపు కాండం తొలిచే పురుగు",
+    "Healthy": "ఆరోగ్యకరమైన వరి"
+},
     "hi": {
         "app_title": "प्लांटपल्स AI",
         "select_language": "भाषा चुनें",
