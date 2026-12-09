@@ -21,7 +21,7 @@ st.set_page_config(
 )
 
 PROJECT_DIR = Path(__file__).resolve().parent
-MODEL_PATH = PROJECT_DIR / "rice_mobilenetv2_model.keras"
+MODEL_PATH = PROJECT_DIR / "rice_mobilenetv2_finetuned.keras"
 ENCODER_PATH = PROJECT_DIR / "rice_label_encoder.pkl"
 
 
