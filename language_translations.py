@@ -33,19 +33,21 @@ translations = {
         "expert_advice": "For Telangana-specific advice, consult PJTSAU, your local Agriculture Officer or Krishi Vigyan Kendra (KVK).",
         "disclaimer": "PlantPulse AI provides preliminary image-based predictions and general crop guidance. Confirm the diagnosis with an agricultural expert before treatment. Product choice, dose and application rate must follow the currently approved label and local agricultural advice.",
         "category": "Category",
+        "date_time": "Date and Time",
+        "image": "Image",
+        "prediction": "Prediction",
+        "disease_names": {
+            "01_Bacterial_leaf_blight": "Bacterial Leaf Blight",
+            "02_Brown_spot": "Brown Spot",
+            "03_False_smut": "False Smut",
+            "04_leaf_sheath_blight": "Leaf Sheath Blight",
+            "05_Leaf_folder": "Leaf Folder",
+            "06_Rice_skipper": "Rice Skipper",
+            "07_White_stem_borer": "White Stem Borer",
+            "08_Yellow_stem_borer": "Yellow Stem Borer",
+            "Healthy": "Healthy",
+        },
     },
-    "category": "Category",
-    "disease_names": {
-    "01_Bacterial_leaf_blight": "Bacterial Leaf Blight",
-    "02_Brown_spot": "Brown Spot",
-    "03_False_smut": "False Smut",
-    "04_leaf_sheath_blight": "Leaf Sheath Blight",
-    "05_Leaf_folder": "Leaf Folder",
-    "06_Rice_skipper": "Rice Skipper",
-    "07_White_stem_borer": "White Stem Borer",
-    "08_Yellow_stem_borer": "Yellow Stem Borer",
-    "Healthy": "Healthy"
-},
 
     "te": {
         "app_title": "ప్లాంట్ పల్స్ AI",
@@ -67,7 +69,6 @@ translations = {
         "detection_caption": "శిక్షణ పొందిన MobileNetV2 మోడల్ ద్వారా ఫోటో ఆధారిత వర్గీకరణ.",
         "recommendations": "పంట సమస్యల అంచనా మరియు సూచనలు",
         "predicted_category": "మోడల్ అంచనా వేసిన వర్గం",
-        "confidence": "మోడల్ అంచనా శాతం",
         "confidence_note": "ఇది మోడల్ ఇచ్చిన అంచనా శాతం మాత్రమే; వ్యాధి ఖచ్చితంగా నిర్ధారించబడిందని అర్థం కాదు.",
         "uncertain": "ఈ అంచనాపై మోడల్‌కు పూర్తి నమ్మకం లేదు. స్పష్టమైన ఫోటోను అప్‌లోడ్ చేసి వ్యవసాయ నిపుణుడితో నిర్ధారించుకోండి.",
         "missing_guidance": "ఈ వర్గానికి సంబంధించిన సూచనలు ప్రస్తుతం అందుబాటులో లేవు.",
@@ -81,18 +82,8 @@ translations = {
         "prediction": "అంచనా",
         "confidence": "నమ్మక స్థాయి",
     },
-    "disease_names": {
-    "01_Bacterial_leaf_blight": "బాక్టీరియా ఆకు ఎండు తెగులు",
-    "02_Brown_spot": "గోధుమ మచ్చ తెగులు",
-    "03_False_smut": "కృత్రిమ కాటుక తెగులు",
-    "04_leaf_sheath_blight": "ఆకు తొడుగు ఎండు తెగులు",
-    "05_Leaf_folder": "ఆకు ముడత పురుగు",
-    "06_Rice_skipper": "వరి స్కిప్పర్ పురుగు",
-    "07_White_stem_borer": "తెల్ల కాండం తొలిచే పురుగు",
-    "08_Yellow_stem_borer": "పసుపు కాండం తొలిచే పురుగు",
-    "Healthy": "ఆరోగ్యకరమైన వరి"
-},
-    "hi": {
+
+       "hi": {
         "app_title": "प्लांटपल्स AI",
         "select_language": "भाषा चुनें",
         "disease": "पहचाना गया रोग या कीट",
@@ -121,6 +112,9 @@ translations = {
         "expert_advice": "तेलंगाना के लिए सलाह हेतु PJTSAU, स्थानीय कृषि अधिकारी या कृषि विज्ञान केंद्र (KVK) से संपर्क करें।",
         "disclaimer": "PlantPulse AI तस्वीर के आधार पर प्रारंभिक अनुमान और सामान्य फसल सलाह देता है। उपचार से पहले कृषि विशेषज्ञ से पुष्टि करें। दवा का चयन, मात्रा और उपयोग वर्तमान स्वीकृत उत्पाद लेबल तथा स्थानीय कृषि सलाह के अनुसार ही करें।",
         "category": "श्रेणी",
+        "date_time": "दिनांक और समय",
+        "image": "चित्र",
+        "prediction": "अनुमान",
     },
 }
 
